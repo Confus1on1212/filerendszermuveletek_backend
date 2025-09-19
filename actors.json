@@ -1,0 +1,27 @@
+[
+    {
+        "id" : 1,
+        "name" : "Luke Skywalker",
+        "actor" : "Mark Hamil"
+    },
+    {
+        "id" : 2,
+        "name" : "Han Solo",
+        "actor" : "Harrison Ford"
+    },
+    {
+        "id" : 3,
+        "name" : "Tony Stark",
+        "actor" : "rdj"
+    },
+    {
+        "id" : 4,
+        "name" : "spiderman",
+        "actor" : "toby maguire"
+    },
+    {
+        "id" : 5,
+        "name" : "batman",
+        "actor" : "christian bale"
+    }
+]
